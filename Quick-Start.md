@@ -8,11 +8,11 @@ Set-up
 ------
 Checkout this repository, 
 
-    $ git clone git@github.com:ukwa/webarchive-discovery.git
+    $ git clone git@github.com:team-h/teamhwebarchive.git
 
 or, if ssh is a problem, via
 
-    $ git clone https://github.com/ukwa/webarchive-discovery.git
+    $ git clone https://github.com/team-h/teamhwebarchive.git
 
 change into the root folder:
 
@@ -21,14 +21,14 @@ change into the root folder:
 Running the development Solr server
 -----------------------------------
 
-In principle, this should all work with the most recent versions of Solr, but as we are currently only able to run Java 7 at the UK Web Archive, this project is build against Solr 5.  To avoid any compatibility issues, download version 5.5.4 from [here](http://archive.apache.org/dist/lucene/solr/5.5.4/). Or, from a shell:
+In principle, this should all work with the most recent versions of Solr, but as we are currently only able to run Java 7 at the UK Web Archive, this project is build against Solr 7.  To avoid any compatibility issues, download version 7.2.0 from [here](http://archive.apache.org/dist/lucene/solr/7.2.0/). Or, from a shell:
 
-    $ curl -O http://archive.apache.org/dist/lucene/solr/5.5.4/solr-5.5.4.zip
+    $ curl -O http://archive.apache.org/dist/lucene/solr/7.2.0/solr-7.2.0.zip
 
 Then you can unpack it and start Solr running:
 
-    $ unzip solr-5.5.4.zip 
-    $  cd solr-5.5.4/
+    $ unzip solr-7.2.0.zip 
+    $  cd solr-7.2.0/
     $ ./bin/solr start
 
 This will fire up a suitable Solr instance, with a UI at [http://localhost:8983/](http://localhost:8983/).
