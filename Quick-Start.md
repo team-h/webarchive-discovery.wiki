@@ -37,7 +37,7 @@ To create a Solr core based on the current schema, you can use:
 
     $ ./bin/solr create_core -c discovery -d ../warc-indexer/src/main/solr/solr/discovery
 
-The core should now be accessible [http://localhost:8983/#/discovery](http://localhost:8983/#/discovery). 
+The core should now be accessible [http://localhost:8983/solr/#/discovery](http://localhost:8983/solr/#/discovery). 
 
 Note that if there have been schema changes, you will need to wipe and create the core, e.g.
 
